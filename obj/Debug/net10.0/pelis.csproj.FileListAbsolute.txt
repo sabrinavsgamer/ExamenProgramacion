@@ -1,0 +1,14 @@
+C:\ProgramacionProyec\pelis\bin\Debug\net10.0\pelis.exe
+C:\ProgramacionProyec\pelis\bin\Debug\net10.0\pelis.deps.json
+C:\ProgramacionProyec\pelis\bin\Debug\net10.0\pelis.runtimeconfig.json
+C:\ProgramacionProyec\pelis\bin\Debug\net10.0\pelis.dll
+C:\ProgramacionProyec\pelis\bin\Debug\net10.0\pelis.pdb
+C:\ProgramacionProyec\pelis\obj\Debug\net10.0\pelis.GeneratedMSBuildEditorConfig.editorconfig
+C:\ProgramacionProyec\pelis\obj\Debug\net10.0\pelis.AssemblyInfoInputs.cache
+C:\ProgramacionProyec\pelis\obj\Debug\net10.0\pelis.AssemblyInfo.cs
+C:\ProgramacionProyec\pelis\obj\Debug\net10.0\pelis.csproj.CoreCompileInputs.cache
+C:\ProgramacionProyec\pelis\obj\Debug\net10.0\pelis.dll
+C:\ProgramacionProyec\pelis\obj\Debug\net10.0\refint\pelis.dll
+C:\ProgramacionProyec\pelis\obj\Debug\net10.0\pelis.pdb
+C:\ProgramacionProyec\pelis\obj\Debug\net10.0\pelis.genruntimeconfig.cache
+C:\ProgramacionProyec\pelis\obj\Debug\net10.0\ref\pelis.dll
